@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 2 80 95">
+  <defs>
+    <linearGradient id="rizeFav" gradientUnits="userSpaceOnUse" x1="16" y1="94" x2="88" y2="6">
+      <stop offset="0%" stop-color="#9E1B3E" />
+      <stop offset="46%" stop-color="#DC325B" />
+      <stop offset="78%" stop-color="#F2893B" />
+      <stop offset="100%" stop-color="#DDA84E" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#rizeFav)">
+    <path d="M 49 4 C 47 16, 37 26, 33 38 C 30 33, 29 29, 29 25 C 17 40, 12 58, 18 74 C 25 90, 42 97, 60 95 C 75 93, 86 84, 89 72 L 89 47 L 78 47 L 78 74 C 73 84, 61 88, 49 87 C 35 85, 28 74, 29 61 C 30 49, 41 42, 54 35 C 63 29, 66 21, 63 14 C 60 19, 56 23, 52 24 C 56 16, 54 9, 49 4 Z" />
+    <path d="M 35 78 L 35 71 L 45 71 L 45 86 Z" />
+    <path d="M 49 88 L 49 63 L 59 63 L 59 88 Z" />
+    <path d="M 63 86 L 63 54 L 74 54 L 74 81 Z" />
+    <path d="M 34 67 C 50 59, 65 49, 78 34 L 72 28 L 90 25 L 87 43 L 81 37 C 68 53, 52 63, 34 67 Z" />
+  </g>
+</svg>
